@@ -5,8 +5,7 @@
 My name's Anshuman, and I was born without my consent.
 
 ## 💡 Can work with:
-Python
-C
+Python, C
 
 
 ## 🚀 Trying to learn:
@@ -14,5 +13,4 @@ Wazuh
 
 ## 🧰 Tools:
 
-Wireshark
-Nmap
+Wireshark, Nmap, Github, Linux
